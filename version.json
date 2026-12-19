@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "description": "EST Sales v1.5.2",
+  "version": "1.5.3",
+  "description": "EST Sales v1.5.3",
   "apk": {
     "arm64": "https://github.com/estelanadu/est-mobile-releases/releases/latest/download/app-arm64-v8a-release.apk",
     "armeabi": "https://github.com/estelanadu/est-mobile-releases/releases/latest/download/app-armeabi-v7a-release.apk"
