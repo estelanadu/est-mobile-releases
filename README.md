@@ -10,8 +10,8 @@ Official APK release repository for the EST Mobile application.
 
 | Release Type | Version | Date |
 |---|---|---|
-| Global Release | 1.5.5+22 | Dec 22, 2026 |
+| Global Release | 1.5.7+24 | Dec 28, 2026 |
 
 ## Latest Version
 
-**1.5.5+22** — Dec 22, 2026
+**1.5.7+24** — Dec 28, 2026
